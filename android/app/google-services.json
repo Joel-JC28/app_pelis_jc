@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "464704697035",
+    "firebase_url": "https://app-pelis-jc-default-rtdb.firebaseio.com",
+    "project_id": "app-pelis-jc",
+    "storage_bucket": "app-pelis-jc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:464704697035:android:6211227e498967f88d614e",
+        "android_client_info": {
+          "package_name": "com.example.app_pelis_jc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2EliOq3Rgj5sE5OZit6gmVo103dYZcLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

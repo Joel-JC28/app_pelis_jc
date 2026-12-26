@@ -1,0 +1,61 @@
+{
+  "peliculas": {
+    "mas-alla-del-horizonte": {
+      "titulo": "Más allá del horizonte",
+      "genero": "Ciencia ficción",
+      "anio": 2025,
+      "minutos": 128,
+      "calificacion": 8.7,
+      "urlPortada": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900",
+      "sinopsis": "Una astronauta recibe una señal imposible desde un planeta lejano y emprende un viaje que pondrá a prueba todo lo que sabe sobre el universo.",
+      "video": "videos/mas-alla-del-horizonte.mp4"
+    },
+    "la-ultima-ciudad": {
+      "titulo": "La última ciudad",
+      "genero": "Suspenso",
+      "anio": 2024,
+      "minutos": 112,
+      "calificacion": 8.2,
+      "urlPortada": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900",
+      "sinopsis": "En una metrópolis cubierta por la niebla, una detective sigue las pistas de un misterio que nadie más se atreve a resolver.",
+      "video": "videos/la-ultima-ciudad.mp4"
+    },
+    "donde-termina-el-mar": {
+      "titulo": "Donde termina el mar",
+      "genero": "Drama",
+      "anio": 2026,
+      "minutos": 106,
+      "calificacion": 7.9,
+      "urlPortada": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900",
+      "sinopsis": "Dos hermanos regresan a la costa de su infancia y descubren que algunos secretos solo salen a flote con la marea.",
+      "video": "videos/donde-termina-el-mar.mp4"
+    },
+    "el-bosque-invisible": {
+      "titulo": "El bosque invisible",
+      "genero": "Aventura",
+      "anio": 2025,
+      "minutos": 118,
+      "calificacion": 8.4,
+      "urlPortada": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=900",
+      "sinopsis": "Una familia encuentra un sendero que no aparece en ningún mapa y cambia para siempre su manera de ver la naturaleza.",
+      "video": "videos/el-bosque-invisible.mp4"
+    },
+    "el-ultimo-vuelo": {
+      "titulo": "El último vuelo",
+      "genero": "Acción",
+      "anio": 2023,
+      "minutos": 121,
+      "calificacion": 7.8,
+      "urlPortada": "https://images.unsplash.com/photo-1474302770737-173ee21bab63?w=900",
+      "sinopsis": "Un piloto retirado acepta una misión de rescate y se enfrenta a la tormenta más peligrosa de su carrera.",
+      "video": "videos/el-ultimo-vuelo.mp4"
+    }
+  },
+  "reproducciones": {
+    "mas-alla-del-horizonte": 1200,
+    "la-ultima-ciudad": 950,
+    "donde-termina-el-mar": 780,
+    "el-bosque-invisible": 640,
+    "el-ultimo-vuelo": 1500
+  }
+}

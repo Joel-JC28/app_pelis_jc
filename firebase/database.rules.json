@@ -1,0 +1,41 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "usuarios": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "peliculas": {
+      ".read": "auth != null",
+      "$id": {
+        ".write": "auth != null && (!data.exists() || data.child('creadoPor').val() === auth.uid) && (!newData.exists() || newData.child('creadoPor').val() === auth.uid)",
+        ".validate": "newData.hasChildren(['titulo', 'genero', 'anio', 'minutos', 'calificacion'])"
+      }
+    },
+    "listas": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "calificaciones": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        "$id": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 10"
+        }
+      }
+    },
+    "reproducciones": {
+      ".read": "auth != null",
+      "$id": {
+        ".write": "auth != null && newData.exists()",
+        ".validate": "newData.isNumber() && ((!data.exists() && newData.val() === 1) || newData.val() === data.val() + 1)"
+      }
+    }
+  }
+}
